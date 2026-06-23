@@ -56,5 +56,61 @@
     "light": "One Light",
     "dark": "One Dark Pro",
   },
+  "theme_overrides": {
+    "One Dark Pro": {
+      "syntax": {
+        // More distinguishable background for inline hints
+        "hint": {
+          "background_color": "#2f343eff",
+        },
+        // Comments Highlighter - https://github.com/thedadams/zed-comment
+        //   TODO WIP MAYBE ? (constant.comment.todo)
+        //   INFO NOTE XXX DOCS PERF TEST * (string.comment.info)
+        //   ERROR FIXME FIX BUG DELETE ! (property.comment.error)
+        //   HACK WARNING WARN SAFETY IMPORTANT # (keyword.comment.warn)
+        "constant.comment.todo": {
+          "background_color": "#dec184cc",
+          "color": "#5d636fff",
+        },
+        "string.comment.info": {
+          "background_color": "#74ade8cc",
+          "color": "#5d636fff",
+        },
+        "keyword.comment.warn": {
+          "background_color": "#dec184cc",
+          "color": "#5d636fff",
+        },
+        "property.comment.error": {
+          "background_color": "#d07277ee",
+          "color": "#5d636fff",
+        },
+      },
+    },
+    "One Light": {
+      "syntax": {
+        // Comments Highlighter - https://github.com/thedadams/zed-comment
+        //   TODO WIP MAYBE ? (constant.comment.todo)
+        //   INFO NOTE XXX DOCS PERF TEST * (string.comment.info)
+        //   ERROR FIXME FIX BUG DELETE ! (property.comment.error)
+        //   HACK WARNING WARN SAFETY IMPORTANT # (keyword.comment.warn)
+        "constant.comment.todo": {
+          "background_color": "#faf2e6ff",
+          "color": "#a2a3a7ff",
+        },
+        "string.comment.info": {
+          "background_color": "#e2e2faff",
+          "color": "#a2a3a7ff",
+        },
+        "keyword.comment.warn": {
+          "background_color": "#faf2e6ff",
+          "color": "#a2a3a7ff",
+        },
+        "property.comment.error": {
+          "background_color": "#fbdfd9ff",
+          "color": "#a2a3a7ff",
+        },
+      },
+    },
+  },
   "wrap_guides": [79, 99],
 }
