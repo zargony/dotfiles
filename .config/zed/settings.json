@@ -18,6 +18,7 @@
   "buffer_line_height": "standard",
   "buffer_font_weight": 300,
   "colorize_brackets": true,
+  "diff_view_style": "unified",
   "icon_theme": {
     "mode": "system",
     "light": "Catppuccin Latte",
