@@ -1,8 +1,4 @@
 [alias]
-ci-check = "check --workspace --all-targets --all-features"
-ci-clippy = "clippy --workspace --all-targets --all-features" # -- --deny warnings --allow deprecated
-ci-fmt = "fmt --all --check"
-ci-test = "test --workspace --all-targets --all-features"
 
 [net]
 #git-fetch-with-cli = true
