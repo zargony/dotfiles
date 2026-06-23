@@ -1,0 +1,23 @@
+aliases:
+  dp: apps/v1/deployments
+  sec: v1/secrets
+  jo: batch/v1/jobs
+  cr: rbac.authorization.k8s.io/v1/clusterroles
+  crb: rbac.authorization.k8s.io/v1/clusterrolebindings
+  ro: rbac.authorization.k8s.io/v1/roles
+  rb: rbac.authorization.k8s.io/v1/rolebindings
+  np: networking.k8s.io/v1/networkpolicies
+  # Added:
+  app: argoproj.io/v1alpha1/applications
+  apps: argoproj.io/v1alpha1/applications
+  cert: cert-manager.io/v1/certificates
+  certs: cert-manager.io/v1/certificates
+  ing: ingresses
+  ings: ingresses
+  gw: gateway.networking.k8s.io/v1/gateways
+  gwc: gateway.networking.k8s.io/v1/gatewayclasses
+  http: gateway.networking.k8s.io/v1/httproutes
+  grpc: gateway.networking.k8s.io/v1/grpcroutes
+  tls: gateway.networking.k8s.io/v1alpha3/tlsroutes
+  tcp: gateway.networking.k8s.io/v1alpha2/tcproutes
+  udp: gateway.networking.k8s.io/v1alpha2/udproutes
