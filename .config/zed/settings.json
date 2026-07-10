@@ -32,15 +32,18 @@
     "hour_format": "hour24",
   },
   "languages": {
-    // "Rust": {},
-    // "TOML": {},
+    "Rust": {},
+    "TOML": {},
     "YAML": {
-      // Disable docker-compose yaml language server, see https://github.com/zed-industries/zed/issues/12122
-      "language_servers": ["yaml-language-server", "!docker-compose"],
+      // // Disable docker-compose yaml language server, see https://github.com/zed-industries/zed/issues/12122
+      // "language_servers": ["yaml-language-server", "!docker-compose"],
     },
   },
   "minimap": {
     "show": "always",
+  },
+  "project_panel": {
+    "git_status_indicator": true,
   },
   "show_whitespaces": "boundary",
   "telemetry": {
