@@ -1,6 +1,6 @@
 k9s:
   liveViewAutoRefresh: false
-  screenDumpDir: ~/Downloads
+  screenDumpDir: /Users/zargony/Downloads
   refreshRate: 2
   apiServerTimeout: 15s
   maxConnRetry: 5
