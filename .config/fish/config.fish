@@ -1,7 +1,7 @@
 set -gx EDITOR vim
 set -gx LANG en_US.UTF-8
 set -gx LESS -i -R
-set -gx PATH /usr/local/sbin /usr/local/bin $PATH
+set -gx PATH $HOME/.local/bin /usr/local/sbin /usr/local/bin $PATH
 
 # Homebrew -- https://brew.sh/
 if test -x /opt/homebrew/bin/brew
