@@ -9,15 +9,13 @@ aliases:
   np: networking.k8s.io/v1/networkpolicies
   # Added:
   app: argoproj.io/v1alpha1/applications
-  apps: argoproj.io/v1alpha1/applications
   cert: cert-manager.io/v1/certificates
-  certs: cert-manager.io/v1/certificates
+  csr: cert-manager.io/v1/certificaterequests
   ing: ingresses
-  ings: ingresses
   gw: gateway.networking.k8s.io/v1/gateways
   gwc: gateway.networking.k8s.io/v1/gatewayclasses
   http: gateway.networking.k8s.io/v1/httproutes
   grpc: gateway.networking.k8s.io/v1/grpcroutes
-  tls: gateway.networking.k8s.io/v1alpha3/tlsroutes
-  tcp: gateway.networking.k8s.io/v1alpha2/tcproutes
-  udp: gateway.networking.k8s.io/v1alpha2/udproutes
+  tls: gateway.networking.k8s.io/v1/tlsroutes
+  tcp: gateway.networking.k8s.io/v1/tcproutes
+  udp: gateway.networking.k8s.io/v1/udproutes
