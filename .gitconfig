@@ -33,8 +33,10 @@
 [gc]
 	autodetach = false
 [diff]
-	compactionHeuristic = true
-	external = difft
+	#algorithm = histogram
+	#compactionHeuristic = true
+	# Difftastic, see https://difftastic.wilfred.me.uk/git.html
+	external = difft --display inline
 [gpg "openpgp"]
 	program = /usr/local/bin/gpg
 [filter "lfs"]
