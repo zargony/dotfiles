@@ -1,4 +1,7 @@
 [alias]
 
+[build]
+#rustc-wrapper = "/opt/homebrew/bin/sccache"
+
 [net]
 #git-fetch-with-cli = true
